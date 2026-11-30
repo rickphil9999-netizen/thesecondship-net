@@ -3,6 +3,20 @@ import type { BlogEntry } from "./types";
 
 export const BLOG_ENTRIES: BlogEntry[] = [
  {
+  "slug": "dead-shift-an-authors-note",
+  "type": "post",
+  "title": "Dead Shift: An Author's Note on Book Three of The Rho Agenda Inception",
+  "date": "2026-11-30T11:45:00",
+  "dateLabel": "November 30, 2026",
+  "year": 2026,
+  "excerpt": "The spy trilogy ends where the crashed ships begin. My no-spoiler introduction to Dead Shift, Book Three of The Rho Agenda Inception.",
+  "commentCount": 0,
+  "words": 1059,
+  "image": "/covers/dead-shift.jpg",
+  "imageAlt": "Cover of Dead Shift by Richard Phillips, Book Three of The Rho Agenda Inception",
+  "oldUrl": ""
+ },
+ {
   "slug": "the-second-ship-an-authors-note",
   "type": "post",
   "title": "The Second Ship: An Author's Note on Book One of The Rho Agenda",
