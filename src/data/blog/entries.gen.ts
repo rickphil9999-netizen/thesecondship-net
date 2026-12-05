@@ -11,7 +11,7 @@ export const BLOG_ENTRIES: BlogEntry[] = [
   "year": 2026,
   "excerpt": "The physics theory behind The Rho Agenda: an experimental model of granular spacetime suggests that matter, gravity, inertia, and even the speed of light may arise from the vibrations of an underlying cosmic structure.",
   "commentCount": 0,
-  "words": 2420,
+  "words": 2870,
   "image": "/blog/media/2026/12/granular-lattice-thumb.png",
   "imageAlt": "Schematic of a granular spacetime lattice compressed at its center and stretched around it",
   "oldUrl": ""
