@@ -5,7 +5,7 @@ export const BLOG_ENTRIES: BlogEntry[] = [
  {
   "slug": "the-physics-behind-the-rho-agenda",
   "type": "post",
-  "title": "What If Gravity Is Really the Stretching of Space Itself?",
+  "title": "The Physics Behind The Rho Agenda: What If Gravity Is the Stretching of Space Itself?",
   "date": "2026-12-05T14:00:00",
   "dateLabel": "December 5, 2026",
   "year": 2026,
