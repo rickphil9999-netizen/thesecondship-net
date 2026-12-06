@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Rss } from "lucide-react";
 import { NEWS } from "@/data/news";
 import { BLOG_PAGES, BLOG_POSTS, blogPostsByYear } from "@/data/blog";
+import { visiblePostTitle } from "@/data/blog/visible-title";
 import { ReadersSignup } from "@/components/readers-signup";
 
 export const Route = createFileRoute("/blog/")({
@@ -98,7 +99,7 @@ function BlogPage() {
                       <time dateTime={latest.date}>{latest.dateLabel}</time>
                     </p>
                     <h3 className="mt-2 font-display text-2xl">
-                      {latest.title}
+                      {visiblePostTitle(latest.slug, latest.title)}
                     </h3>
                     <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                       {latest.excerpt}
@@ -175,7 +176,7 @@ function BlogPage() {
                       </time>
                       <div className="min-w-0">
                         <h3 className="font-display text-xl leading-snug group-hover:underline group-hover:underline-offset-4">
-                          {post.title}
+                          {visiblePostTitle(post.slug, post.title)}
                         </h3>
                         <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
                           {post.excerpt}

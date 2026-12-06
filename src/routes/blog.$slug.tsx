@@ -4,6 +4,7 @@ import { BlogComments } from "@/components/blog-comments";
 import { ReadersSignup } from "@/components/readers-signup";
 import { Button } from "@/components/ui/button";
 import { OppressiveGloomCredit } from "@/components/oppressive-gloom-credit";
+import { visiblePostTitle } from "@/data/blog/visible-title";
 
 const SITE = "https://thesecondship.net";
 
@@ -72,8 +73,14 @@ function BlogEntryPage() {
               <time dateTime={entry.date}>{entry.dateLabel}</time>
             )}
           </p>
-          <h1 className="mt-3 font-display text-4xl leading-tight sm:text-5xl">
-            {entry.title}
+          <h1
+            className={
+              entry.slug === "the-physics-behind-the-rho-agenda"
+                ? "mt-3 font-display text-4xl leading-tight sm:text-5xl sm:[text-wrap:pretty]"
+                : "mt-3 font-display text-4xl leading-tight sm:text-5xl"
+            }
+          >
+            {visiblePostTitle(entry.slug, entry.title)}
           </h1>
         </header>
 
