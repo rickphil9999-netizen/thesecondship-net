@@ -66,6 +66,33 @@ function BookPage() {
         </div>
       </div>
 
+      {book.review ? (
+        <section
+          aria-labelledby="book-review-heading"
+          className="mt-16 max-w-3xl border-t border-border pt-12"
+        >
+          <p className="text-xs uppercase tracking-[0.28em] text-muted-foreground">
+            {book.review.label}
+          </p>
+          <h2
+            id="book-review-heading"
+            className="mt-6 font-display text-3xl italic leading-snug text-foreground sm:text-4xl"
+          >
+            {book.review.title}
+          </h2>
+          <blockquote className="mt-8 border-l-2 border-border pl-5 sm:pl-6">
+            <div className="flex flex-col gap-[1.25em] text-[1.0625rem] italic leading-[1.75] text-muted-foreground">
+              {book.review.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+          </blockquote>
+          <p className="mt-6 text-sm text-muted-foreground">
+            {book.review.attribution}
+          </p>
+        </section>
+      ) : null}
+
       <div className="mt-16 flex flex-wrap justify-between gap-4 border-t border-border pt-8">
         {prev ? (
           <Button asChild variant="ghost">
