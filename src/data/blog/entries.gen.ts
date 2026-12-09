@@ -3,6 +3,20 @@ import type { BlogEntry } from "./types";
 
 export const BLOG_ENTRIES: BlogEntry[] = [
  {
+  "slug": "immune-an-authors-note",
+  "type": "post",
+  "title": "Immune: An Author's Note on Book Two of The Rho Agenda",
+  "date": "2026-12-09T12:57:00",
+  "dateLabel": "December 9, 2026",
+  "year": 2026,
+  "excerpt": "The transformation accelerates. So does the body count. My no-spoiler introduction to Immune, Book Two of The Rho Agenda.",
+  "commentCount": 0,
+  "words": 504,
+  "image": "/covers/immune.jpg",
+  "imageAlt": "Cover of Immune by Richard Phillips, Book Two of The Rho Agenda",
+  "oldUrl": ""
+ },
+ {
   "slug": "the-physics-behind-the-rho-agenda",
   "type": "post",
   "title": "The Physics Behind The Rho Agenda: What If Gravity Is the Stretching of Space Itself?",
