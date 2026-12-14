@@ -204,7 +204,7 @@ export const BOOKS: Book[] = [
     genre: "scifi",
     hook: "An open door. An invasion path. A choice for the species.",
     blurb:
-      "The original trilogy reaches its endgame. A wormhole, an enemy that has been waiting, and a decision that will decide whether humanity remains human. Wormhole is the book that sends readers straight into Assimilation — and the one Amazon readers have reviewed by the thousands.",
+      "The original trilogy reaches its endgame. A wormhole, an enemy that has been waiting, and a decision that will decide whether humanity remains human. Wormhole is the book that sends readers straight into Assimilation, and the one Amazon readers have reviewed by the thousands.",
   },
   {
     slug: "the-kasari-nexus",
