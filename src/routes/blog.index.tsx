@@ -119,7 +119,11 @@ function BlogPage() {
                 <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
                   {item.date}
                 </p>
-                <h3 className="mt-2 font-display text-2xl">{item.title}</h3>
+                <h3 className="mt-2 font-display text-2xl">
+                  {item.slug === "the-storm-is-coming-a-first-look-at-unpunished"
+                    ? "The Storm Is Coming: A First Look at Unpunished"
+                    : item.title}
+                </h3>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                   {item.dek}
                 </p>
