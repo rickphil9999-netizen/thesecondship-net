@@ -3,6 +3,20 @@ import type { BlogEntry } from "./types";
 
 export const BLOG_ENTRIES: BlogEntry[] = [
  {
+  "slug": "wormhole-an-authors-note",
+  "type": "post",
+  "title": "Wormhole: An Author's Note on Book Three of The Rho Agenda",
+  "date": "2026-12-20T09:00:00",
+  "dateLabel": "December 20, 2026",
+  "year": 2026,
+  "excerpt": "An open door, an invasion path, and a choice for the species. My no-spoiler introduction to Wormhole, Book Three of The Rho Agenda.",
+  "commentCount": 0,
+  "words": 205,
+  "image": "/covers/wormhole.jpg",
+  "imageAlt": "Cover of Wormhole by Richard Phillips, Book Three of The Rho Agenda",
+  "oldUrl": ""
+ },
+ {
   "slug": "immune-an-authors-note",
   "type": "post",
   "title": "Immune: An Author's Note on Book Two of The Rho Agenda",
