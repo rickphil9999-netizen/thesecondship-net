@@ -3,6 +3,20 @@ import type { BlogEntry } from "./types";
 
 export const BLOG_ENTRIES: BlogEntry[] = [
  {
+  "slug": "the-kasari-nexus-an-authors-note",
+  "type": "post",
+  "title": "The Kasari Nexus: An Author's Note on Book One of Assimilation",
+  "date": "2026-12-27T09:00:00",
+  "dateLabel": "December 27, 2026",
+  "year": 2026,
+  "excerpt": "Earth is no longer the only battlefield. My no-spoiler introduction to The Kasari Nexus, Book One of Assimilation, in the Rho Agenda universe that began with The Second Ship.",
+  "commentCount": 0,
+  "words": 580,
+  "image": "/covers/kasari-nexus.jpg",
+  "imageAlt": "Cover of The Kasari Nexus by Richard Phillips, Book One of Assimilation",
+  "oldUrl": ""
+ },
+ {
   "slug": "wormhole-an-authors-note",
   "type": "post",
   "title": "Wormhole: An Author's Note on Book Three of The Rho Agenda",
